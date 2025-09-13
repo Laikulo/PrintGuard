@@ -1,11 +1,13 @@
 from typing import Dict
 import requests
+
+from .base import PrinterClient
 from ...models import (FileInfo, JobInfoResponse,
                        TemperatureReadings, TemperatureReading,
                        PrinterState, PrinterTemperatures)
 
 
-class OctoPrintClient:
+class OctoPrintClient(PrinterClient):
     """
     A client for interacting with OctoPrint's REST API.
     

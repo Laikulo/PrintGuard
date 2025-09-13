@@ -916,7 +916,7 @@ document.getElementById('modalUnlinkPrinterBtn').addEventListener('click', () =>
 });
 
 document.getElementById('modalPrinterConnectionType').addEventListener('change', (e) => {
-    document.getElementById('modalOctoprintConfig').style.display = e.target.value === 'octoprint' ? 'block' : 'none';
+    document.getElementById('modalOctoprintConfig').style.display = (e.target.value === 'octoprint' || e.target.value === 'moonraker') ? 'block' : 'none';
 });
 
 document.getElementById('linkPrinterForm')?.addEventListener('submit', async (e) => {
